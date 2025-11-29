@@ -32,13 +32,13 @@ export function Footer() {
             className="flex items-center gap-4"
           >
             <a
-              href="#"
+              href="https://www.instagram.com/losbladersguatemala?igsh=MXhqNXBoc2xucm93cA"
               className="w-12 h-12 rounded-full bg-gray-900 hover:bg-gradient-to-br hover:from-green-600 hover:to-primary hover:shadow-lg hover:shadow-primary/50 flex items-center justify-center transition-all duration-300 transform hover:scale-110"
             >
               <Instagram className="w-6 h-6 text-white" />
             </a>
             <a
-              href="#"
+              href="https://www.facebook.com/share/g/17HzwXw68u/"
               className="w-12 h-12 rounded-full bg-gray-900 hover:bg-gradient-to-br hover:from-primary hover:to-green-400 hover:shadow-lg hover:shadow-primary/50 flex items-center justify-center transition-all duration-300 transform hover:scale-110"
             >
               <Facebook className="w-6 h-6 text-white" />

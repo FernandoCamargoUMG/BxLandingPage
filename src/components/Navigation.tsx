@@ -1,6 +1,7 @@
 ﻿import { useState } from 'react';
 import { motion } from 'motion/react';
 import { Menu, X } from 'lucide-react';
+import dranImage from '@/assets/dran.jpg';
 
 export function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
@@ -23,8 +24,11 @@ export function Navigation() {
             animate={{ opacity: 1, x: 0 }}
             className="flex items-center gap-3"
           >
-            <div className="w-10 h-10 rounded-full bg-gradient-to-br from-blue-500 to-blue-600 flex items-center justify-center shadow-lg shadow-blue-500/50">
-              <div className="w-6 h-6 rounded-full border-2 border-yellow-400 animate-spin" style={{ animationDuration: '3s' }}></div>
+            <div>
+              <img
+                src={dranImage}
+                alt="Dran"
+                className="w-10 h-10 rounded-full border-2 border-yellow-400"/>
             </div>
             <span className="text-white uppercase tracking-wider">Los Bladers Guatemala</span>
           </motion.div>
