@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Install Tailwind CSS",
+			"type": "shell",
+			"command": "npm install -D tailwindcss postcss autoprefixer; npx tailwindcss init",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
